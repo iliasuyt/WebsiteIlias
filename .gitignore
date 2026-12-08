@@ -1,0 +1,26 @@
+# Geheimen (site is publiek; nooit committen)
+.env
+.env.*
+*.pem
+*.key
+
+# Lokale Claude Code-instellingen
+.claude/settings.local.json
+
+# Editor: enkel settings.json (Live Server-poort) delen
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tijdelijk
+*.log
+*.tmp
+*.bak
+
+# Tijdelijke map van de Playwright-testtool
+.playwright-mcp/

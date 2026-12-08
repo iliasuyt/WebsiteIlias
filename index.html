@@ -1,17 +1,19 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-page="index.html">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ilias Uyttenbroeck | CV Portfolio</title>
   <meta name="description" content="Professioneel CV-portfolio van Ilias Uyttenbroeck: student programmeren, data-analyse, softwareontwikkeling en leiderschapservaring.">
+  <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles/style.css">
   <script defer src="scripts/main.js"></script>
 </head>
 <body>
-<header class="header"><div class="container header-inner"><a class="logo" href="index.html">Ilias<span>.</span></a><nav class="navbar" aria-label="Hoofdnavigatie"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="opleiding.html">Opleiding</a></li><li><a href="stage.html">Stage OHL</a></li><li><a href="ervaring.html">Ervaring</a></li><li><a href="ius.html">Mijn onderneming</a></li><li><a href="vaardigheden.html">Vaardigheden</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
-<main>
-  <section class="hero">
+<header id="site-header"><noscript><nav class="container" aria-label="Hoofdnavigatie" style="padding:1rem 0"><a href="index.html">Home</a> · <a href="opleiding.html">Opleiding</a> · <a href="stage.html">Stage OHL</a> · <a href="ervaring.html">Ervaring</a> · <a href="ius.html">Mijn onderneming</a> · <a href="vaardigheden.html">Vaardigheden</a> · <a href="contact.html">Contact</a></nav></noscript></header><script src="scripts/shell.js"></script>
+<main id="inhoud">
+  <section class="hero"><div class="hero-fallback"></div><canvas id="gl" aria-hidden="true"></canvas>
     <div class="container hero-grid">
       <div>
         <span class="kicker">CV portfolio • programmeren • data-analyse</span>
@@ -20,10 +22,11 @@
         <div class="hero-actions">
           <a class="btn btn-primary" href="stage.html">Bekijk mijn stage bij OHL</a>
           <a class="btn btn-secondary" href="vaardigheden.html">Bekijk mijn vaardigheden</a>
+          <a class="btn btn-ius" href="https://iusoftware.com" target="_blank" rel="noopener noreferrer">Bezoek iusoftware.com <span aria-hidden="true">↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a>
         </div>
       </div>
       <aside class="profile-card" aria-label="Profiel van Ilias">
-        <img class="profile-photo" src="img/selfieCV.jpeg" alt="Foto van Ilias Uyttenbroeck">
+        <img class="profile-photo" src="img/selfie-800.jpg" alt="Foto van Ilias Uyttenbroeck" width="800" height="1275" decoding="async">
         <div class="profile-meta">
           <div class="meta-pill"><span>Locatie</span><strong>Leuven</strong></div>
           <div class="meta-pill"><span>Focus</span><strong>Software & data</strong></div>
@@ -32,6 +35,36 @@
       </aside>
     </div>
   </section>
+
+  <div class="marquee" role="img" aria-label="Technologieën: C#, ASP.NET Core, Razor Pages, Java, Spring Boot, Python, JavaScript, React, React Native, Angular, SQL, Docker, GitHub">
+    <div class="track" aria-hidden="true">
+      <span>C#</span><b>•</b><span>ASP.NET Core</span><b>•</b><span>Razor Pages</span><b>•</b><span>Java</span><b>•</b><span>Spring Boot</span><b>•</b><span>Python</span><b>•</b><span>JavaScript</span><b>•</b><span>React</span><b>•</b><span>React Native</span><b>•</b><span>Angular</span><b>•</b><span>SQL</span><b>•</b><span>Docker</span><b>•</b><span>GitHub</span><b>•</b>
+      <span>C#</span><b>•</b><span>ASP.NET Core</span><b>•</b><span>Razor Pages</span><b>•</b><span>Java</span><b>•</b><span>Spring Boot</span><b>•</b><span>Python</span><b>•</b><span>JavaScript</span><b>•</b><span>React</span><b>•</b><span>React Native</span><b>•</b><span>Angular</span><b>•</b><span>SQL</span><b>•</b><span>Docker</span><b>•</b><span>GitHub</span><b>•</b>
+    </div>
+  </div>
+
+  <section class="section"><div class="container">
+    <article class="feature-panel ius-spot" data-spotlight>
+      <div class="ius-spot-logo"><img class="ius-logo" src="img/ius-logo-800.png" alt="Logo van IUS – Ilias Uyttenbroeck Software" width="800" height="267" loading="lazy" decoding="async"></div>
+      <div class="ius-spot-copy"><span class="kicker">Student-zelfstandige</span><h2>Oprichter van IUS</h2><p>Naast mijn studies bouw ik met IUS – Ilias Uyttenbroeck Software zelfstandig aan software en eigen digitale projecten. Zo zet ik technische kennis meteen om in praktijkervaring.</p><div class="hero-actions"><a class="btn btn-ius" href="https://iusoftware.com" target="_blank" rel="noopener noreferrer">Bezoek iusoftware.com <span aria-hidden="true">↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a><a class="btn btn-secondary" href="ius.html">Ontdek mijn onderneming</a></div></div>
+    </article>
+  </div></section>
+
+  <section class="section chapters"><div class="container">
+    <div class="section-head"><div><span class="kicker">Technische focus</span><h2>Wat ik doe met IUS</h2></div><p>Mijn focus ligt op relevante softwaredisciplines waarin ik mijn opleiding verder verdiep en zelfstandig ervaring opbouw.</p></div>
+    <div class="chapters-stage" data-chapters data-active="1">
+      <div class="chapters-visual" aria-hidden="true">
+        <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div>
+        <div class="chapters-num"><span class="n1">01</span><span class="n2">02</span><span class="n3">03</span><span class="n4">04</span></div>
+      </div>
+      <ol class="chapters-list">
+        <li class="chapter is-active" data-chapter="1" data-n="01"><h3>Webontwikkeling & webapplicaties</h3><p>Websites en webapplicaties uitwerken met aandacht voor een duidelijke structuur, gebruiksvriendelijkheid en onderhoudbare code.</p><ul class="tag-list"><li>HTML/CSS</li><li>JavaScript</li><li>React</li><li>ASP.NET Core</li><li>Razor Pages</li></ul></li>
+        <li class="chapter" data-chapter="2" data-n="02"><h3>Mobiele applicaties</h3><p>Digitale ideeën vertalen naar mobiele toepassingen en daarbij ervaring opbouwen met interfaces, logica en verschillende schermformaten.</p><ul class="tag-list"><li>React Native</li><li>Expo</li></ul></li>
+        <li class="chapter" data-chapter="3" data-n="03"><h3>Back-end & API-integraties</h3><p>Werken aan de logica achter toepassingen, gegevensuitwisseling en koppelingen tussen software via API’s.</p><ul class="tag-list"><li>ASP.NET Core</li><li>Spring Boot</li><li>REST API’s</li><li>SQL Server</li><li>PostgreSQL</li></ul></li>
+        <li class="chapter" data-chapter="4" data-n="04"><h3>Software op maat & eigen projecten</h3><p>Oplossingen ontwerpen rond een concrete behoefte en eigen ideeën stap voor stap uitwerken tot testbare software.</p><ul class="tag-list"><li>C#</li><li>.NET</li><li>Docker</li><li>GitHub Actions</li></ul></li>
+      </ol>
+    </div>
+  </div></section>
 
   <section class="section"><div class="container">
     <div class="section-head"><div><span class="kicker">Professioneel profiel</span><h2>Wat mij typeert</h2></div><p>Een combinatie van technische basis, ervaring met data in een professionele sportomgeving en duidelijke people skills.</p></div>
@@ -48,13 +81,6 @@
     </div>
   </div></section>
 
-  <section class="section"><div class="container">
-    <article class="feature-panel ius-overview">
-      <div class="ius-overview-logo"><img class="ius-logo-compact" src="img/ius-logo-transparent.png" alt="Logo van IUS – Ilias Uyttenbroeck Software" width="2172" height="724"></div>
-      <div><span class="kicker">Student-zelfstandige</span><h2>Oprichter van IUS</h2><p>Naast mijn studies bouw ik met IUS – Ilias Uyttenbroeck Software zelfstandig aan software en eigen digitale projecten. Zo zet ik technische kennis meteen om in praktijkervaring.</p><div class="hero-actions"><a class="btn btn-secondary" href="ius.html">Ontdek mijn onderneming</a></div></div>
-    </article>
-  </div></section>
-
   <section class="section"><div class="container two-one">
     <article class="feature-panel">
       <span class="kicker">Waarom deze website</span>
@@ -69,5 +95,6 @@
     </article>
   </div></section>
 </main>
-<footer class="footer"><div class="container">&copy; <span data-year></span> Ilias Uyttenbroeck</div></footer>
+<footer id="site-footer"></footer><script src="scripts/shell.js"></script>
+<script type="module" src="scripts/app.js"></script>
 </body></html>

@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-page="ius.html">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mijn onderneming IUS | Ilias Uyttenbroeck</title>
   <meta name="description" content="Ilias Uyttenbroeck stelt IUS voor: zijn eigen softwareonderneming waarmee hij als student-zelfstandige praktijkervaring opbouwt in softwareontwikkeling.">
+  <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles/style.css">
   <script defer src="scripts/main.js"></script>
 </head>
 <body>
-<a class="skip-link" href="#inhoud">Ga naar de inhoud</a>
-<header class="header"><div class="container header-inner"><a class="logo" href="index.html">Ilias<span>.</span></a><nav class="navbar" aria-label="Hoofdnavigatie"><ul><li><a href="index.html">Home</a></li><li><a href="opleiding.html">Opleiding</a></li><li><a href="stage.html">Stage OHL</a></li><li><a href="ervaring.html">Ervaring</a></li><li><a href="ius.html" aria-current="page">Mijn onderneming</a></li><li><a href="vaardigheden.html">Vaardigheden</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
+<header id="site-header"><noscript><nav class="container" aria-label="Hoofdnavigatie" style="padding:1rem 0"><a href="index.html">Home</a> · <a href="opleiding.html">Opleiding</a> · <a href="stage.html">Stage OHL</a> · <a href="ervaring.html">Ervaring</a> · <a href="ius.html">Mijn onderneming</a> · <a href="vaardigheden.html">Vaardigheden</a> · <a href="contact.html">Contact</a></nav></noscript></header><script src="scripts/shell.js"></script>
 <main id="inhoud">
-  <section class="hero">
+  <section class="hero"><div class="hero-fallback"></div>
     <div class="container ius-hero-grid">
       <div>
         <span class="kicker">Student-zelfstandige • softwareontwikkeling</span>
@@ -21,10 +22,11 @@
         <div class="hero-actions">
           <a class="btn btn-primary" href="#waarom">Waarom ik gestart ben</a>
           <a class="btn btn-secondary" href="#activiteiten">Mijn technische activiteiten</a>
+          <a class="btn btn-ius" href="https://iusoftware.com" target="_blank" rel="noopener noreferrer">Bezoek iusoftware.com <span aria-hidden="true">↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a>
         </div>
       </div>
       <aside class="ius-brand-panel" aria-label="IUS – Ilias Uyttenbroeck Software">
-        <img class="ius-logo" src="img/ius-logo-transparent.png" alt="Logo van IUS – Ilias Uyttenbroeck Software" width="2172" height="724">
+        <img class="ius-logo" src="img/ius-logo-800.png" alt="Logo van IUS – Ilias Uyttenbroeck Software" width="800" height="267" decoding="async">
       </aside>
     </div>
   </section>
@@ -72,6 +74,7 @@
     </div>
   </div></section>
 </main>
-<footer class="footer"><div class="container">&copy; <span data-year></span> Ilias Uyttenbroeck</div></footer>
+<footer id="site-footer"></footer><script src="scripts/shell.js"></script>
+<script type="module" src="scripts/app.js"></script>
 </body>
 </html>

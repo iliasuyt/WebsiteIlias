@@ -1,15 +1,17 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-page="opleiding.html">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Opleiding | Ilias Uyttenbroeck</title>
   <meta name="description" content="Opleiding en studietraject van Ilias Uyttenbroeck.">
+  <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles/style.css"><script defer src="scripts/main.js"></script>
 </head>
 <body>
-<header class="header"><div class="container header-inner"><a class="logo" href="index.html">Ilias<span>.</span></a><nav class="navbar" aria-label="Hoofdnavigatie"><ul><li><a href="index.html">Home</a></li><li><a href="opleiding.html" aria-current="page">Opleiding</a></li><li><a href="stage.html">Stage OHL</a></li><li><a href="ervaring.html">Ervaring</a></li><li><a href="ius.html">Mijn onderneming</a></li><li><a href="vaardigheden.html">Vaardigheden</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
-<main>
-  <section class="hero"><div class="container"><span class="kicker">Studietraject</span><h1 class="page-title">Praktijkgerichte opleiding in programmeren en IT.</h1><p class="lead">Mijn traject combineert ondernemende communicatie uit het secundair onderwijs met een sterke technische basis vanuit UCLL.</p></div></section>
+<header id="site-header"><noscript><nav class="container" aria-label="Hoofdnavigatie" style="padding:1rem 0"><a href="index.html">Home</a> · <a href="opleiding.html">Opleiding</a> · <a href="stage.html">Stage OHL</a> · <a href="ervaring.html">Ervaring</a> · <a href="ius.html">Mijn onderneming</a> · <a href="vaardigheden.html">Vaardigheden</a> · <a href="contact.html">Contact</a></nav></noscript></header><script src="scripts/shell.js"></script>
+<main id="inhoud">
+  <section class="hero"><div class="hero-fallback"></div><div class="container"><span class="kicker">Studietraject</span><h1 class="page-title">Praktijkgerichte opleiding in programmeren en IT.</h1><p class="lead">Mijn traject combineert ondernemende communicatie uit het secundair onderwijs met een sterke technische basis vanuit UCLL.</p></div></section>
   <section class="section"><div class="container">
     <div class="section-head"><div><span class="kicker">Mijn opleidingen</span><h2>Van communicatie naar IT</h2></div><p>Deze combinatie helpt mij om technische oplossingen niet alleen te bouwen, maar ook duidelijk uit te leggen.</p></div>
     <ul class="timeline">
@@ -21,5 +23,6 @@
     </ul>
   </div></section>
 </main>
-<footer class="footer"><div class="container">&copy; <span data-year></span> Ilias Uyttenbroeck</div></footer>
+<footer id="site-footer"></footer><script src="scripts/shell.js"></script>
+<script type="module" src="scripts/app.js"></script>
 </body></html>
